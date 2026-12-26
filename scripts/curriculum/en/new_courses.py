@@ -15,6 +15,7 @@ from nails_c2 import C2  # noqa: E402
 from apply_dialogue import CURRICULUM_VERSION, add_dialogue  # noqa: E402
 from nails_b_more import B_MORE  # noqa: E402
 from nails_c_more import C1_MORE, C2_MORE  # noqa: E402
+from garment_workers import WORKER  # noqa: E402  (10 sewing-floor lessons, appended so old ids stay)
 
 ROOT = Path(__file__).resolve().parents[3]
 VERSION = CURRICULUM_VERSION  # must equal CURRICULUM_VERSIONS.en in src/lib/course-library.ts
@@ -692,6 +693,8 @@ GARMENT = [
        ("By how much could waste be cut?", ["About a fifth", "Half", "10%"], 0, "'about a fifth'."),
        ("Why is it worth the higher cost?", ["Workers like it", "Many buyers require sustainable materials", "It's faster"], 1, "'many buyers now require sustainable materials'.")]),
 ]
+# 10 bài thợ may: thêm SAU 12 bài gốc để id cũ (garment-a1-1 …) không đổi.
+GARMENT = GARMENT + [L(*item) for item in WORKER]
 
 
 def vocab_questions(lesson_id, vocab):
@@ -759,4 +762,4 @@ def build(course_id, title, overview, lessons):
 
 build("nails", "Tiếng Anh ngành nails", "50 bài từ A1 đến C2 cho thợ làm móng: dụng cụ, đặt lịch, màu và kiểu móng, vệ sinh an toàn, tư vấn dịch vụ, xử lý khiếu nại, pedicure, nhóm và tiệc cưới, thanh toán, ca làm, xu hướng mùa, chăm sóc tại nhà, báo cáo doanh thu, phỏng vấn và quản lý tiệm (đến B2); nâng cao C1–C2: tư vấn tình trạng móng, dị ứng và sự cố, chính sách, đào tạo, thương hiệu, nhà cung cấp, quy định, thuyết phục khách, khiếu nại, đầu tư, hợp đồng, họp nhóm, truyền thông khủng hoảng, sản phẩm xanh, workshop và thuê mặt bằng.", NAILS)
 build("facial", "Tiếng Anh ngành spa & chăm sóc da", "12 bài từ A1 đến B2 cho kỹ thuật viên spa: loại da, đón khách, hướng dẫn khi làm, phân tích da, sản phẩm, xử lý kích ứng, liệu trình chuyên sâu và vận hành spa.", FACIAL)
-build("garment", "Tiếng Anh ngành may mặc", "12 bài từ A1 đến B2 cho công nhân, tổ trưởng và nhân viên văn phòng xưởng may: dụng cụ, chuyền may, size và số đo, QC, an toàn, buyer, đóng gói, đàm phán và kiểm toán.", GARMENT)
+build("garment", "Tiếng Anh ngành may mặc", "22 bài từ A1 đến B2. 12 bài nền cho công nhân, tổ trưởng và văn phòng; thêm 10 bài cho thợ may trên chuyền: đầu ca, chỉ kim suốt, bó cắt, lỗi may, sự cố máy, phiếu hướng dẫn, chuyển công đoạn, kim gãy, tháo may và bàn giao ca.", GARMENT)

@@ -160,7 +160,7 @@ const en: LangConfig = {
   {
     id: "garment",
     title: "Tiếng Anh ngành may mặc",
-    subtitle: "Chuyền may, QC, buyer và giao hàng",
+    subtitle: "Thợ may trên chuyền, QC, buyer và giao hàng",
     icon: "garment",
     color: "purple",
     scene: "Làm việc với buyer về mẫu",
