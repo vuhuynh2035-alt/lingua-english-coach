@@ -107,8 +107,8 @@ function envWithJdk() {
 const env = envWithJdk();
 // cmd cannot start gradlew.bat when the project path has spaces or accents: PowerShell handles them.
 const result = isWin
-  ? spawnSync("powershell.exe", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", `& '.\\gradlew.bat' assembleRelease --no-daemon ${versionArgs.map((arg) => `'${arg}'`).join(" ")}; exit $LASTEXITCODE`], { cwd: android, stdio: "inherit", env })
-  : spawnSync(gradlew, ["assembleRelease", "--no-daemon", ...versionArgs], { cwd: android, stdio: "inherit", env });
+  ? spawnSync("powershell.exe", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", `& '.\\gradlew.bat' assembleRelease ${versionArgs.map((arg) => `'${arg}'`).join(" ")}; exit $LASTEXITCODE`], { cwd: android, stdio: "inherit", env })
+  : spawnSync(gradlew, ["assembleRelease", ...versionArgs], { cwd: android, stdio: "inherit", env });
 
 if (result.error) {
   console.error(result.error);

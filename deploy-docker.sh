@@ -5,7 +5,9 @@
 set -e
 
 echo "=== DANG DONG BO VA CAP NHAT TEACHER AI TREN DOCKER ==="
-git pull origin main
+if [ "${SKIP_GIT_PULL:-0}" != "1" ]; then
+  git pull --ff-only origin main
+fi
 echo "--- Dang dung ban moi (ban cu van chay) ---"
 docker compose build
 echo "--- Thay container ---"

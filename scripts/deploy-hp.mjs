@@ -45,13 +45,15 @@ async function main() {
   console.log(`Máy chủ ${host}: ${dir} đang ở commit ${probe.out}; bản đang chạy thật: ${(await liveVersion()) || "không đọc được"}; bản cần: ${wanted}.`);
   if (checkOnly) return 0;
 
-  console.log("Cập nhật mã và dựng lại container (khoảng 3 phút)...");
-  const deploy = ssh(`cd '${dir}' && git pull --ff-only origin main && git log --oneline -1 && bash deploy-docker.sh 2>&1 | tail -4`);
+  console.log("Cập nhật mã và dựng lại container...");
+  const started = Date.now();
+  const deploy = ssh(`cd '${dir}' && git pull --ff-only origin main && git log --oneline -1 && SKIP_GIT_PULL=1 bash deploy-docker.sh`);
   if (deploy.code !== 0) {
     console.error("✗ Deploy máy chủ HP thất bại (xem các dòng trên). Mã trên GitHub phải được đẩy trước khi deploy.");
     return 1;
   }
-  console.log(deploy.out);
+  if (deploy.out) console.log(deploy.out);
+  console.log(`Dựng và khởi chạy container xong sau ${Math.round((Date.now() - started) / 1000)}s.`);
 
   for (let attempt = 1; attempt <= 12; attempt += 1) {
     const live = await liveVersion();
