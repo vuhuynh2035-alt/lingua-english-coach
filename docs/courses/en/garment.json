@@ -1,9 +1,9 @@
 {
   "id": "garment",
   "title": "Tiếng Anh ngành may mặc",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "framework": "CEFR A1–B2",
-  "overview": "12 bài từ A1 đến B2 cho công nhân, tổ trưởng và nhân viên văn phòng xưởng may: dụng cụ, chuyền may, size và số đo, QC, an toàn, buyer, đóng gói, đàm phán và kiểm toán.",
+  "overview": "22 bài từ A1 đến B2. 12 bài nền cho công nhân, tổ trưởng và văn phòng; thêm 10 bài cho thợ may trên chuyền: đầu ca, chỉ kim suốt, bó cắt, lỗi may, sự cố máy, phiếu hướng dẫn, chuyển công đoạn, kim gãy, tháo may và bàn giao ca.",
   "contentLicense": "Nội dung biên soạn riêng cho Teacher AI theo khung CEFR",
   "references": [
     {
@@ -601,6 +601,404 @@
       "audioIds": []
     },
     {
+      "id": "garment-a1-4",
+      "level": "A1",
+      "unit": "A1 · Bài 4",
+      "category": "Giao tiếp",
+      "title": "Đầu ca: chấm công, nhận bó, vào máy",
+      "objective": "Chào tổ trưởng, báo đã vào ca và xác nhận chỗ ngồi, công đoạn, bó hàng.",
+      "reading": "Line leader: Good morning. Please clock in first.\nWorker: Good morning. I'm clocked in. Where do I sit today?\nLine leader: Sit at machine eight. You will join the side seams.\nWorker: Side seams. Okay. Is this my bundle?\nLine leader: Yes. This bundle is size medium, navy. There are twenty pieces.\nWorker: Twenty pieces, size medium, navy. I will start now.",
+      "dialogue": [
+        {
+          "speaker": "Line leader",
+          "text": "Good morning. Please clock in first.",
+          "translation": "Chào buổi sáng. Em chấm công trước đã."
+        },
+        {
+          "speaker": "Worker",
+          "text": "Good morning. I'm clocked in. Where do I sit today?",
+          "translation": "Chào buổi sáng. Em chấm công rồi. Hôm nay em ngồi máy nào ạ?"
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Sit at machine eight. You will join the side seams.",
+          "translation": "Ngồi máy số tám. Em sẽ may đường sườn."
+        },
+        {
+          "speaker": "Worker",
+          "text": "Side seams. Okay. Is this my bundle?",
+          "translation": "Đường sườn. Vâng. Đây có phải bó của em không ạ?"
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Yes. This bundle is size medium, navy. There are twenty pieces.",
+          "translation": "Đúng rồi. Bó này cỡ vừa, màu navy. Có hai mươi chi tiết."
+        },
+        {
+          "speaker": "Worker",
+          "text": "Twenty pieces, size medium, navy. I will start now.",
+          "translation": "Hai mươi chi tiết, cỡ vừa, màu navy. Em bắt đầu ngay ạ."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "clock in",
+          "definition": "chấm công vào ca",
+          "example": "Please clock in first."
+        },
+        {
+          "term": "bundle",
+          "definition": "bó hàng (bán thành phẩm)",
+          "example": "Is this my bundle?"
+        },
+        {
+          "term": "side seam",
+          "definition": "đường may sườn",
+          "example": "You will join the side seams."
+        },
+        {
+          "term": "machine",
+          "definition": "máy (may)",
+          "example": "Sit at machine eight."
+        },
+        {
+          "term": "navy",
+          "definition": "xanh navy",
+          "example": "This bundle is navy."
+        },
+        {
+          "term": "start",
+          "definition": "bắt đầu",
+          "example": "I will start now."
+        }
+      ],
+      "grammar": {
+        "title": "Câu hỏi Where / Is this...? đầu ca",
+        "explanation": "Where do I sit? hỏi chỗ. Is this my bundle? hỏi xác nhận.",
+        "examples": [
+          "Where do I sit today?",
+          "Is this my bundle?",
+          "I'm clocked in."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Đọc số máy: machine EIGHT",
+        "tip": "Nhấn số máy để không ngồi nhầm: eight ≠ eighty.",
+        "words": [
+          "clock",
+          "bundle",
+          "seam",
+          "eight"
+        ]
+      },
+      "speakingTasks": [
+        "Báo với tổ trưởng là bạn đã chấm công và hỏi chỗ ngồi.",
+        "Nhắc lại cỡ, màu và số lượng bó hàng vừa nhận."
+      ],
+      "questions": [
+        {
+          "prompt": "What should the worker do first?",
+          "options": [
+            "Change the needle",
+            "Start sewing",
+            "Clock in"
+          ],
+          "answer": 2,
+          "explanation": "'Please clock in first.'"
+        },
+        {
+          "prompt": "Where should the worker sit?",
+          "options": [
+            "Machine eighteen",
+            "Machine eight",
+            "The cutting room"
+          ],
+          "answer": 1,
+          "explanation": "'Sit at machine eight.'"
+        },
+        {
+          "prompt": "What will the worker sew?",
+          "options": [
+            "Side seams",
+            "Collars",
+            "Pockets"
+          ],
+          "answer": 0,
+          "explanation": "'join the side seams'."
+        },
+        {
+          "prompt": "How many pieces are in the bundle?",
+          "options": [
+            "Twenty",
+            "Twelve",
+            "Eight"
+          ],
+          "answer": 0,
+          "explanation": "'twenty pieces'."
+        },
+        {
+          "prompt": "Choose the correct question.",
+          "options": [
+            "Where sit I today?",
+            "Where do I sit today?",
+            "Where I sit today?"
+          ],
+          "answer": 1,
+          "explanation": "Where + do + I + động từ?"
+        },
+        {
+          "prompt": "Complete the sentence: Please _____ first.",
+          "options": [
+            "clock in",
+            "machine",
+            "bundle"
+          ],
+          "answer": 0,
+          "explanation": "“clock in” nghĩa là “chấm công vào ca”. Câu đầy đủ: Please clock in first."
+        },
+        {
+          "prompt": "What does “bundle” mean?",
+          "options": [
+            "bó hàng (bán thành phẩm)",
+            "máy (may)",
+            "bắt đầu"
+          ],
+          "answer": 0,
+          "explanation": "“bundle” = bó hàng (bán thành phẩm). Ví dụ: Is this my bundle?"
+        },
+        {
+          "prompt": "Complete the sentence: You will join the _____s.",
+          "options": [
+            "side seam",
+            "machine",
+            "start"
+          ],
+          "answer": 0,
+          "explanation": "“side seam” nghĩa là “đường may sườn”. Câu đầy đủ: You will join the side seams."
+        },
+        {
+          "prompt": "What does “machine” mean?",
+          "options": [
+            "máy (may)",
+            "chấm công vào ca",
+            "bó hàng (bán thành phẩm)"
+          ],
+          "answer": 0,
+          "explanation": "“machine” = máy (may). Ví dụ: Sit at machine eight."
+        },
+        {
+          "prompt": "Complete the sentence: This bundle is _____.",
+          "options": [
+            "start",
+            "machine",
+            "navy"
+          ],
+          "answer": 2,
+          "explanation": "“navy” nghĩa là “xanh navy”. Câu đầy đủ: This bundle is navy."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-a1-5",
+      "level": "A1",
+      "unit": "A1 · Bài 5",
+      "category": "Từ vựng",
+      "title": "Thay chỉ, suốt và kim",
+      "objective": "Nói hết chỉ, suốt gần hết, kim cong và xin phép thay đúng cách.",
+      "reading": "Worker: Excuse me. My thread is finished.\nLine leader: Change the top thread. Use white thread for this style.\nWorker: The bobbin is almost empty too.\nLine leader: Take a full bobbin from the box. Then sew two stitches to check.\nWorker: The needle looks bent. Should I change it?\nLine leader: Yes. Switch off the machine, change the needle, and call me if it still skips.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "Excuse me. My thread is finished.",
+          "translation": "Xin lỗi chị. Chỉ của em hết rồi."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Change the top thread. Use white thread for this style.",
+          "translation": "Thay chỉ trên. Dùng chỉ trắng cho mã này."
+        },
+        {
+          "speaker": "Worker",
+          "text": "The bobbin is almost empty too.",
+          "translation": "Suốt cũng gần hết rồi ạ."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Take a full bobbin from the box. Then sew two stitches to check.",
+          "translation": "Lấy một suốt đầy trong hộp. Rồi may thử hai mũi để kiểm tra."
+        },
+        {
+          "speaker": "Worker",
+          "text": "The needle looks bent. Should I change it?",
+          "translation": "Kim trông bị cong. Em có nên thay không ạ?"
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Yes. Switch off the machine, change the needle, and call me if it still skips.",
+          "translation": "Có. Tắt máy, thay kim, và gọi chị nếu máy vẫn bỏ mũi."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "top thread",
+          "definition": "chỉ trên",
+          "example": "Change the top thread."
+        },
+        {
+          "term": "bobbin",
+          "definition": "suốt chỉ",
+          "example": "The bobbin is almost empty."
+        },
+        {
+          "term": "bent",
+          "definition": "bị cong",
+          "example": "The needle looks bent."
+        },
+        {
+          "term": "switch off",
+          "definition": "tắt máy",
+          "example": "Switch off the machine."
+        },
+        {
+          "term": "skip",
+          "definition": "bỏ mũi",
+          "example": "Call me if it still skips."
+        },
+        {
+          "term": "style",
+          "definition": "mã hàng, kiểu",
+          "example": "Use white thread for this style."
+        }
+      ],
+      "grammar": {
+        "title": "Should I...? để xin ý kiến",
+        "explanation": "Should I + động từ: tôi có nên... không?",
+        "examples": [
+          "Should I change the needle?",
+          "Should I use white thread?",
+          "Should I call the mechanic?"
+        ]
+      },
+      "pronunciation": {
+        "focus": "Âm /θ/ và /ð/: thread, the bobbin",
+        "tip": "thread: lưỡi giữa hai răng. Đừng đọc 'tờ-rét'.",
+        "words": [
+          "thread",
+          "bobbin",
+          "needle",
+          "switch"
+        ]
+      },
+      "speakingTasks": [
+        "Báo hết chỉ và hỏi dùng màu chỉ nào.",
+        "Nói kim bị cong và hỏi có nên thay không."
+      ],
+      "questions": [
+        {
+          "prompt": "What is finished?",
+          "options": [
+            "The style",
+            "The bobbin only",
+            "The thread"
+          ],
+          "answer": 2,
+          "explanation": "'My thread is finished.'"
+        },
+        {
+          "prompt": "Which thread should the worker use?",
+          "options": [
+            "White thread",
+            "Navy thread",
+            "Black thread"
+          ],
+          "answer": 0,
+          "explanation": "'Use white thread'."
+        },
+        {
+          "prompt": "What should the worker take from the box?",
+          "options": [
+            "A full bobbin",
+            "A new bundle",
+            "A ticket"
+          ],
+          "answer": 0,
+          "explanation": "'Take a full bobbin'."
+        },
+        {
+          "prompt": "What is wrong with the needle?",
+          "options": [
+            "It is missing",
+            "It is too long",
+            "It looks bent"
+          ],
+          "answer": 2,
+          "explanation": "'The needle looks bent.'"
+        },
+        {
+          "prompt": "Choose the correct question.",
+          "options": [
+            "I should change needle?",
+            "Should I change the needle?",
+            "Should I changing the needle?"
+          ],
+          "answer": 1,
+          "explanation": "Should I + động từ nguyên mẫu."
+        },
+        {
+          "prompt": "Complete the sentence: Change the _____.",
+          "options": [
+            "top thread",
+            "skip",
+            "style"
+          ],
+          "answer": 0,
+          "explanation": "“top thread” nghĩa là “chỉ trên”. Câu đầy đủ: Change the top thread."
+        },
+        {
+          "prompt": "What does “bobbin” mean?",
+          "options": [
+            "bỏ mũi",
+            "bị cong",
+            "suốt chỉ"
+          ],
+          "answer": 2,
+          "explanation": "“bobbin” = suốt chỉ. Ví dụ: The bobbin is almost empty."
+        },
+        {
+          "prompt": "Complete the sentence: The needle looks _____.",
+          "options": [
+            "skip",
+            "bent",
+            "top thread"
+          ],
+          "answer": 1,
+          "explanation": "“bent” nghĩa là “bị cong”. Câu đầy đủ: The needle looks bent."
+        },
+        {
+          "prompt": "What does “switch off” mean?",
+          "options": [
+            "bị cong",
+            "suốt chỉ",
+            "tắt máy"
+          ],
+          "answer": 2,
+          "explanation": "“switch off” = tắt máy. Ví dụ: Switch off the machine."
+        },
+        {
+          "prompt": "Complete the sentence: Call me if it still _____s.",
+          "options": [
+            "style",
+            "skip",
+            "bent"
+          ],
+          "answer": 1,
+          "explanation": "“skip” nghĩa là “bỏ mũi”. Câu đầy đủ: Call me if it still skips."
+        }
+      ],
+      "audioIds": []
+    },
+    {
       "id": "garment-a2-1",
       "level": "A2",
       "unit": "A2 · Bài 1",
@@ -1182,6 +1580,603 @@
       "audioIds": []
     },
     {
+      "id": "garment-a2-4",
+      "level": "A2",
+      "unit": "A2 · Bài 4",
+      "category": "Giao tiếp",
+      "title": "Đối chiếu bó cắt với phiếu",
+      "objective": "Kiểm tra phiếu bó, cỡ, màu, số lượng và dừng may khi hàng không khớp.",
+      "reading": "Worker: I got bundle number fourteen, but the ticket says size large.\nLine leader: Check the pieces. What size is on the fabric label?\nWorker: The label says medium. The colour is navy, not black.\nLine leader: Stop. Don't sew this bundle. Put it on the red table.\nWorker: There are also two pieces missing. I counted eighteen, not twenty.\nLine leader: Good catch. I'll ask the cutting room for the missing pieces and a correct ticket.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "I got bundle number fourteen, but the ticket says size large.",
+          "translation": "Em nhận bó số mười bốn, nhưng phiếu ghi cỡ lớn."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Check the pieces. What size is on the fabric label?",
+          "translation": "Kiểm tra các chi tiết. Nhãn trên vải ghi cỡ nào?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "The label says medium. The colour is navy, not black.",
+          "translation": "Nhãn ghi cỡ vừa. Màu là navy, không phải đen."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Stop. Don't sew this bundle. Put it on the red table.",
+          "translation": "Dừng lại. Đừng may bó này. Để lên bàn đỏ."
+        },
+        {
+          "speaker": "Worker",
+          "text": "There are also two pieces missing. I counted eighteen, not twenty.",
+          "translation": "Còn thiếu hai chi tiết nữa. Em đếm được mười tám, không phải hai mươi."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Good catch. I'll ask the cutting room for the missing pieces and a correct ticket.",
+          "translation": "Phát hiện kịp đấy. Chị sẽ nhờ tổ cắt đưa chi tiết thiếu và phiếu đúng."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "ticket",
+          "definition": "phiếu bó",
+          "example": "The ticket says size large."
+        },
+        {
+          "term": "label",
+          "definition": "nhãn",
+          "example": "The label says medium."
+        },
+        {
+          "term": "missing",
+          "definition": "bị thiếu",
+          "example": "Two pieces are missing."
+        },
+        {
+          "term": "count",
+          "definition": "đếm",
+          "example": "I counted eighteen."
+        },
+        {
+          "term": "cutting room",
+          "definition": "tổ cắt",
+          "example": "I'll ask the cutting room."
+        },
+        {
+          "term": "catch",
+          "definition": "phát hiện kịp",
+          "example": "Good catch."
+        }
+      ],
+      "grammar": {
+        "title": "but / not để báo hàng không khớp",
+        "explanation": "Dùng but khi hai thông tin trái nhau; not để phủ định.",
+        "examples": [
+          "The ticket says large, but the label says medium.",
+          "The colour is navy, not black.",
+          "I counted eighteen, not twenty."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Nhấn số khi đếm: eightTEEN, TWENty",
+        "tip": "Nói rõ số lượng thiếu để tổ trưởng ghi đúng.",
+        "words": [
+          "ticket",
+          "label",
+          "missing",
+          "fourteen"
+        ]
+      },
+      "speakingTasks": [
+        "Báo phiếu bó không khớp với nhãn trên hàng.",
+        "Nói bạn đếm thiếu mấy chi tiết."
+      ],
+      "questions": [
+        {
+          "prompt": "What size does the ticket say?",
+          "options": [
+            "Medium",
+            "Small",
+            "Large"
+          ],
+          "answer": 2,
+          "explanation": "'the ticket says size large'."
+        },
+        {
+          "prompt": "What size is on the fabric label?",
+          "options": [
+            "Small",
+            "Medium",
+            "Large"
+          ],
+          "answer": 1,
+          "explanation": "'The label says medium.'"
+        },
+        {
+          "prompt": "What should the worker do with this bundle?",
+          "options": [
+            "Sew it quickly",
+            "Hide it",
+            "Not sew it"
+          ],
+          "answer": 2,
+          "explanation": "'Don't sew this bundle.'"
+        },
+        {
+          "prompt": "How many pieces did the worker count?",
+          "options": [
+            "Twenty",
+            "Eighteen",
+            "Fourteen"
+          ],
+          "answer": 1,
+          "explanation": "'I counted eighteen'."
+        },
+        {
+          "prompt": "Choose the sentence that shows a mismatch.",
+          "options": [
+            "The colour is navy, not black.",
+            "The colour navy black.",
+            "The colour is navy and black."
+          ],
+          "answer": 0,
+          "explanation": "A, not B = là A, không phải B."
+        },
+        {
+          "prompt": "Complete the sentence: The _____ says size large.",
+          "options": [
+            "count",
+            "cutting room",
+            "ticket"
+          ],
+          "answer": 2,
+          "explanation": "“ticket” nghĩa là “phiếu bó”. Câu đầy đủ: The ticket says size large."
+        },
+        {
+          "prompt": "What does “label” mean?",
+          "options": [
+            "bị thiếu",
+            "phát hiện kịp",
+            "nhãn"
+          ],
+          "answer": 2,
+          "explanation": "“label” = nhãn. Ví dụ: The label says medium."
+        },
+        {
+          "prompt": "Complete the sentence: Two pieces are _____.",
+          "options": [
+            "missing",
+            "cutting room",
+            "ticket"
+          ],
+          "answer": 0,
+          "explanation": "“missing” nghĩa là “bị thiếu”. Câu đầy đủ: Two pieces are missing."
+        },
+        {
+          "prompt": "What does “count” mean?",
+          "options": [
+            "phiếu bó",
+            "tổ cắt",
+            "đếm"
+          ],
+          "answer": 2,
+          "explanation": "“count” = đếm. Ví dụ: I counted eighteen."
+        },
+        {
+          "prompt": "Complete the sentence: I'll ask the _____.",
+          "options": [
+            "label",
+            "ticket",
+            "cutting room"
+          ],
+          "answer": 2,
+          "explanation": "“cutting room” nghĩa là “tổ cắt”. Câu đầy đủ: I'll ask the cutting room."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-a2-5",
+      "level": "A2",
+      "unit": "A2 · Bài 5",
+      "category": "Kỹ năng",
+      "title": "Báo lỗi may ngay tại máy",
+      "objective": "Mô tả nhăn đường may, bỏ mũi, vết dầu và hỏi cách xử lý.",
+      "reading": "Worker: Can you look at this shirt? The seam is puckered, and I see skipped stitches on the hem.\nLine leader: When did it start?\nWorker: After I changed the needle. The first ten pieces look fine.\nLine leader: Unpick this one and resew it. Keep the bad pieces separate.\nWorker: There's also a small oil mark near the pocket.\nLine leader: Don't hide it. Mark it with a sticker and put it in the repair box.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "Can you look at this shirt? The seam is puckered, and I see skipped stitches on the hem.",
+          "translation": "Chị xem giúp em chiếc áo này được không ạ? Đường may bị nhăn, và em thấy bỏ mũi ở lai áo."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "When did it start?",
+          "translation": "Bắt đầu từ lúc nào?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "After I changed the needle. The first ten pieces look fine.",
+          "translation": "Sau khi em thay kim. Mười chiếc đầu trông vẫn ổn."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Unpick this one and resew it. Keep the bad pieces separate.",
+          "translation": "Tháo chiếc này và may lại. Để riêng các chiếc lỗi."
+        },
+        {
+          "speaker": "Worker",
+          "text": "There's also a small oil mark near the pocket.",
+          "translation": "Còn một vết dầu nhỏ gần túi áo nữa ạ."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Don't hide it. Mark it with a sticker and put it in the repair box.",
+          "translation": "Đừng giấu. Đánh dấu bằng sticker và bỏ vào thùng hàng sửa."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "puckered",
+          "definition": "bị nhăn, bị dúm",
+          "example": "The seam is puckered."
+        },
+        {
+          "term": "skipped stitch",
+          "definition": "mũi bỏ, mũi nhảy",
+          "example": "I see skipped stitches on the hem."
+        },
+        {
+          "term": "hem",
+          "definition": "lai áo, gấu",
+          "example": "The hem is uneven."
+        },
+        {
+          "term": "unpick",
+          "definition": "tháo đường may",
+          "example": "Unpick this one and resew it."
+        },
+        {
+          "term": "oil mark",
+          "definition": "vết dầu",
+          "example": "There's an oil mark near the pocket."
+        },
+        {
+          "term": "repair box",
+          "definition": "thùng hàng sửa",
+          "example": "Put it in the repair box."
+        }
+      ],
+      "grammar": {
+        "title": "There's / I see để chỉ lỗi",
+        "explanation": "There's + danh từ; I see + lỗi trên sản phẩm.",
+        "examples": [
+          "There's an oil mark near the pocket.",
+          "I see skipped stitches.",
+          "The seam is puckered."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Âm cuối: puckered, skipped, marked",
+        "tip": "Đọc rõ -ed: skipped /skɪpt/, không nuốt âm cuối.",
+        "words": [
+          "puckered",
+          "skipped",
+          "unpick",
+          "repair"
+        ]
+      },
+      "speakingTasks": [
+        "Chỉ cho tổ trưởng hai lỗi trên một chiếc áo.",
+        "Hỏi phải để hàng lỗi ở đâu."
+      ],
+      "questions": [
+        {
+          "prompt": "What is wrong with the seam?",
+          "options": [
+            "It is puckered",
+            "It is the wrong colour",
+            "It is too short"
+          ],
+          "answer": 0,
+          "explanation": "'The seam is puckered'."
+        },
+        {
+          "prompt": "Where are the skipped stitches?",
+          "options": [
+            "On the collar",
+            "On the hem",
+            "On the sleeve"
+          ],
+          "answer": 1,
+          "explanation": "'on the hem'."
+        },
+        {
+          "prompt": "When did the problem start?",
+          "options": [
+            "This morning",
+            "After lunch only",
+            "After the needle change"
+          ],
+          "answer": 2,
+          "explanation": "'After I changed the needle.'"
+        },
+        {
+          "prompt": "Where should the worker put the marked shirt?",
+          "options": [
+            "In the finished box",
+            "In the repair box",
+            "On the red table only"
+          ],
+          "answer": 1,
+          "explanation": "'put it in the repair box'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Not hide it don't.",
+            "Don't hide it.",
+            "Don't hiding it."
+          ],
+          "answer": 1,
+          "explanation": "Don't + động từ nguyên mẫu."
+        },
+        {
+          "prompt": "Complete the sentence: The seam is _____.",
+          "options": [
+            "unpick",
+            "hem",
+            "puckered"
+          ],
+          "answer": 2,
+          "explanation": "“puckered” nghĩa là “bị nhăn, bị dúm”. Câu đầy đủ: The seam is puckered."
+        },
+        {
+          "prompt": "What does “skipped stitch” mean?",
+          "options": [
+            "mũi bỏ, mũi nhảy",
+            "tháo đường may",
+            "bị nhăn, bị dúm"
+          ],
+          "answer": 0,
+          "explanation": "“skipped stitch” = mũi bỏ, mũi nhảy. Ví dụ: I see skipped stitches on the hem."
+        },
+        {
+          "prompt": "Complete the sentence: The _____ is uneven.",
+          "options": [
+            "skipped stitch",
+            "oil mark",
+            "hem"
+          ],
+          "answer": 2,
+          "explanation": "“hem” nghĩa là “lai áo, gấu”. Câu đầy đủ: The hem is uneven."
+        },
+        {
+          "prompt": "What does “unpick” mean?",
+          "options": [
+            "bị nhăn, bị dúm",
+            "tháo đường may",
+            "thùng hàng sửa"
+          ],
+          "answer": 1,
+          "explanation": "“unpick” = tháo đường may. Ví dụ: Unpick this one and resew it."
+        },
+        {
+          "prompt": "Complete the sentence: There's an _____ near the pocket.",
+          "options": [
+            "unpick",
+            "oil mark",
+            "repair box"
+          ],
+          "answer": 1,
+          "explanation": "“oil mark” nghĩa là “vết dầu”. Câu đầy đủ: There's an oil mark near the pocket."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-a2-6",
+      "level": "A2",
+      "unit": "A2 · Bài 6",
+      "category": "Giao tiếp",
+      "title": "Máy kẹt, rối chỉ và mất điện",
+      "objective": "Báo máy kẹt hoặc mất điện, dừng máy an toàn và hỏi máy dự phòng.",
+      "reading": "Worker: My machine is jammed. The thread is tangled under the plate.\nLine leader: Stop sewing. Don't pull the fabric hard.\nWorker: I switched it off. Can the mechanic come?\nLine leader: Yes. Use the spare machine at the end of the line.\nWorker: The power just went off on two machines.\nLine leader: Wait. Don't touch the cables. I'll call the mechanic now.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "My machine is jammed. The thread is tangled under the plate.",
+          "translation": "Máy em bị kẹt. Chỉ bị rối dưới mặt nguyệt."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Stop sewing. Don't pull the fabric hard.",
+          "translation": "Dừng may. Đừng kéo vải mạnh."
+        },
+        {
+          "speaker": "Worker",
+          "text": "I switched it off. Can the mechanic come?",
+          "translation": "Em tắt máy rồi. Thợ máy đến được không ạ?"
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Yes. Use the spare machine at the end of the line.",
+          "translation": "Được. Dùng máy dự phòng ở cuối chuyền."
+        },
+        {
+          "speaker": "Worker",
+          "text": "The power just went off on two machines.",
+          "translation": "Hai máy vừa mất điện."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Wait. Don't touch the cables. I'll call the mechanic now.",
+          "translation": "Đợi đã. Đừng chạm vào dây điện. Chị gọi thợ máy ngay."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "jammed",
+          "definition": "bị kẹt",
+          "example": "My machine is jammed."
+        },
+        {
+          "term": "tangled",
+          "definition": "bị rối",
+          "example": "The thread is tangled."
+        },
+        {
+          "term": "plate",
+          "definition": "mặt nguyệt, tấm kim",
+          "example": "The thread is under the plate."
+        },
+        {
+          "term": "spare",
+          "definition": "dự phòng",
+          "example": "Use the spare machine."
+        },
+        {
+          "term": "power",
+          "definition": "điện",
+          "example": "The power went off."
+        },
+        {
+          "term": "cable",
+          "definition": "dây điện",
+          "example": "Don't touch the cables."
+        }
+      ],
+      "grammar": {
+        "title": "Câu mệnh lệnh phủ định: Don't + V",
+        "explanation": "Don't pull / Don't touch: cấm làm việc nguy hiểm.",
+        "examples": [
+          "Don't pull the fabric hard.",
+          "Don't touch the cables.",
+          "Stop sewing."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Nối âm: switched it off /swɪtʃt‿ɪt‿ɒf/",
+        "tip": "Nói liền 'switched it off' khi báo đã tắt máy.",
+        "words": [
+          "jammed",
+          "tangled",
+          "spare",
+          "cable"
+        ]
+      },
+      "speakingTasks": [
+        "Báo máy kẹt và hỏi thợ máy.",
+        "Nhắc đồng nghiệp không kéo vải mạnh và không chạm dây điện."
+      ],
+      "questions": [
+        {
+          "prompt": "What is tangled under the plate?",
+          "options": [
+            "A cable",
+            "The thread",
+            "The fabric"
+          ],
+          "answer": 1,
+          "explanation": "'The thread is tangled under the plate.'"
+        },
+        {
+          "prompt": "What must the worker not do?",
+          "options": [
+            "Pull the fabric hard",
+            "Switch off the machine",
+            "Call the line leader"
+          ],
+          "answer": 0,
+          "explanation": "'Don't pull the fabric hard.'"
+        },
+        {
+          "prompt": "Which machine should the worker use?",
+          "options": [
+            "The cutting machine",
+            "The spare machine",
+            "Machine eight"
+          ],
+          "answer": 1,
+          "explanation": "'Use the spare machine'."
+        },
+        {
+          "prompt": "What happened to two machines?",
+          "options": [
+            "The power went off",
+            "They ran out of thread",
+            "They were moved"
+          ],
+          "answer": 0,
+          "explanation": "'The power just went off'."
+        },
+        {
+          "prompt": "Choose the safety instruction.",
+          "options": [
+            "Don't touch the cables.",
+            "Not touch the cables.",
+            "Don't touching cables."
+          ],
+          "answer": 0,
+          "explanation": "Don't + động từ nguyên mẫu."
+        },
+        {
+          "prompt": "Complete the sentence: My machine is _____.",
+          "options": [
+            "tangled",
+            "jammed",
+            "cable"
+          ],
+          "answer": 1,
+          "explanation": "“jammed” nghĩa là “bị kẹt”. Câu đầy đủ: My machine is jammed."
+        },
+        {
+          "prompt": "What does “tangled” mean?",
+          "options": [
+            "bị rối",
+            "dây điện",
+            "dự phòng"
+          ],
+          "answer": 0,
+          "explanation": "“tangled” = bị rối. Ví dụ: The thread is tangled."
+        },
+        {
+          "prompt": "Complete the sentence: The thread is under the _____.",
+          "options": [
+            "cable",
+            "spare",
+            "plate"
+          ],
+          "answer": 2,
+          "explanation": "“plate” nghĩa là “mặt nguyệt, tấm kim”. Câu đầy đủ: The thread is under the plate."
+        },
+        {
+          "prompt": "What does “spare” mean?",
+          "options": [
+            "dự phòng",
+            "bị rối",
+            "điện"
+          ],
+          "answer": 0,
+          "explanation": "“spare” = dự phòng. Ví dụ: Use the spare machine."
+        },
+        {
+          "prompt": "Complete the sentence: The _____ went off.",
+          "options": [
+            "spare",
+            "power",
+            "tangled"
+          ],
+          "answer": 1,
+          "explanation": "“power” nghĩa là “điện”. Câu đầy đủ: The power went off."
+        }
+      ],
+      "audioIds": []
+    },
+    {
       "id": "garment-b1-1",
       "level": "B1",
       "unit": "B1 · Bài 1",
@@ -1749,6 +2744,608 @@
           ],
           "answer": 0,
           "explanation": "“finishing” nghĩa là “hoàn thiện”. Câu đầy đủ: The finishing team trims and presses."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-b1-4",
+      "level": "B1",
+      "unit": "B1 · Bài 4",
+      "category": "Kỹ năng",
+      "title": "Đọc phiếu hướng dẫn may",
+      "objective": "Đọc đường may, dấu khớp rập, mật độ mũi và may thử một sản phẩm trước.",
+      "reading": "Line leader: Before you start, read the work instruction for this style.\nWorker: It says seam allowance is one centimetre, and I must match the notches.\nLine leader: Right. Sew twelve stitches per inch. Topstitch the pocket with the same thread colour.\nWorker: What if the notch is hard to see?\nLine leader: Stop and ask. Don't guess. A wrong seam allowance will fail the measurement check.\nWorker: Okay. I'll sew one piece first and show you.\nLine leader: Good. Only continue when the first piece matches the sample.",
+      "dialogue": [
+        {
+          "speaker": "Line leader",
+          "text": "Before you start, read the work instruction for this style.",
+          "translation": "Trước khi bắt đầu, đọc phiếu hướng dẫn may của mã này."
+        },
+        {
+          "speaker": "Worker",
+          "text": "It says seam allowance is one centimetre, and I must match the notches.",
+          "translation": "Phiếu ghi cử may một xăng-ti-mét, và em phải khớp dấu bấm."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Right. Sew twelve stitches per inch. Topstitch the pocket with the same thread colour.",
+          "translation": "Đúng. May mười hai mũi một inch. Diễu túi bằng chỉ cùng màu."
+        },
+        {
+          "speaker": "Worker",
+          "text": "What if the notch is hard to see?",
+          "translation": "Nếu không thấy rõ dấu bấm thì sao ạ?"
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Stop and ask. Don't guess. A wrong seam allowance will fail the measurement check.",
+          "translation": "Dừng lại và hỏi. Đừng đoán. Cử may sai sẽ không qua được bước kiểm số đo."
+        },
+        {
+          "speaker": "Worker",
+          "text": "Okay. I'll sew one piece first and show you.",
+          "translation": "Vâng. Em may thử một chiếc trước rồi đưa chị xem."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Good. Only continue when the first piece matches the sample.",
+          "translation": "Tốt. Chỉ may tiếp khi chiếc đầu khớp với mẫu."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "work instruction",
+          "definition": "phiếu hướng dẫn may",
+          "example": "Read the work instruction."
+        },
+        {
+          "term": "seam allowance",
+          "definition": "đường may, cử may",
+          "example": "The seam allowance is one centimetre."
+        },
+        {
+          "term": "notch",
+          "definition": "dấu bấm, dấu khớp rập",
+          "example": "Match the notches."
+        },
+        {
+          "term": "stitches per inch",
+          "definition": "số mũi trên một inch",
+          "example": "Sew twelve stitches per inch."
+        },
+        {
+          "term": "topstitch",
+          "definition": "may diễu",
+          "example": "Topstitch the pocket."
+        },
+        {
+          "term": "guess",
+          "definition": "đoán",
+          "example": "Don't guess."
+        }
+      ],
+      "grammar": {
+        "title": "must / Don't / What if...?",
+        "explanation": "must = bắt buộc; Don't guess; What if...? = nếu ... thì sao?",
+        "examples": [
+          "I must match the notches.",
+          "Don't guess.",
+          "What if the notch is hard to see?"
+        ]
+      },
+      "pronunciation": {
+        "focus": "Đọc thông số: twelve stitches per inch",
+        "tip": "Nhấn số và đơn vị: TWELVE stitches per INCH.",
+        "words": [
+          "allowance",
+          "notch",
+          "topstitch",
+          "instruction"
+        ]
+      },
+      "speakingTasks": [
+        "Đọc to cử may và mật độ mũi trên phiếu.",
+        "Hỏi tổ trưởng khi không thấy dấu bấm."
+      ],
+      "questions": [
+        {
+          "prompt": "What is the seam allowance?",
+          "options": [
+            "Twelve centimetres",
+            "One inch",
+            "One centimetre"
+          ],
+          "answer": 2,
+          "explanation": "'seam allowance is one centimetre'."
+        },
+        {
+          "prompt": "How many stitches per inch?",
+          "options": [
+            "Twelve",
+            "Twenty",
+            "Ten"
+          ],
+          "answer": 0,
+          "explanation": "'twelve stitches per inch'."
+        },
+        {
+          "prompt": "What should the worker do if the notch is hard to see?",
+          "options": [
+            "Skip that piece",
+            "Stop and ask",
+            "Guess"
+          ],
+          "answer": 1,
+          "explanation": "'Stop and ask. Don't guess.'"
+        },
+        {
+          "prompt": "When can the worker continue?",
+          "options": [
+            "When the first piece matches the sample",
+            "After sewing twenty pieces",
+            "After lunch"
+          ],
+          "answer": 0,
+          "explanation": "'when the first piece matches the sample'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "I must to match the notches.",
+            "I must matching the notches.",
+            "I must match the notches."
+          ],
+          "answer": 2,
+          "explanation": "must + động từ nguyên mẫu."
+        },
+        {
+          "prompt": "Complete the sentence: Read the _____.",
+          "options": [
+            "topstitch",
+            "work instruction",
+            "guess"
+          ],
+          "answer": 1,
+          "explanation": "“work instruction” nghĩa là “phiếu hướng dẫn may”. Câu đầy đủ: Read the work instruction."
+        },
+        {
+          "prompt": "What does “seam allowance” mean?",
+          "options": [
+            "đường may, cử may",
+            "số mũi trên một inch",
+            "may diễu"
+          ],
+          "answer": 0,
+          "explanation": "“seam allowance” = đường may, cử may. Ví dụ: The seam allowance is one centimetre."
+        },
+        {
+          "prompt": "Complete the sentence: Match the _____es.",
+          "options": [
+            "stitches per inch",
+            "notch",
+            "seam allowance"
+          ],
+          "answer": 1,
+          "explanation": "“notch” nghĩa là “dấu bấm, dấu khớp rập”. Câu đầy đủ: Match the notches."
+        },
+        {
+          "prompt": "What does “stitches per inch” mean?",
+          "options": [
+            "số mũi trên một inch",
+            "may diễu",
+            "dấu bấm, dấu khớp rập"
+          ],
+          "answer": 0,
+          "explanation": "“stitches per inch” = số mũi trên một inch. Ví dụ: Sew twelve stitches per inch."
+        },
+        {
+          "prompt": "Complete the sentence: _____ the pocket.",
+          "options": [
+            "notch",
+            "topstitch",
+            "work instruction"
+          ],
+          "answer": 1,
+          "explanation": "“topstitch” nghĩa là “may diễu”. Câu đầy đủ: Topstitch the pocket."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-b1-5",
+      "level": "B1",
+      "unit": "B1 · Bài 5",
+      "category": "Giao tiếp",
+      "title": "Cắt chỉ và chuyển sang công đoạn sau",
+      "objective": "Báo đã xong bó, xác nhận đã cắt chỉ, đếm hàng và giao đúng vị trí.",
+      "reading": "Worker: I've finished this bundle. All twenty hems are sewn.\nNext operator: Are the threads trimmed?\nWorker: Yes. I trimmed the loose threads and counted the pieces twice.\nNext operator: Please put the bundle ticket on top and place it on my left.\nWorker: Here it is. Two pieces need pressing because the seam is a bit open.\nNext operator: Thanks. I'll press those two before I attach the labels.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "I've finished this bundle. All twenty hems are sewn.",
+          "translation": "Em đã xong bó này. Cả hai mươi lai đều đã may."
+        },
+        {
+          "speaker": "Next operator",
+          "text": "Are the threads trimmed?",
+          "translation": "Chỉ đã cắt chưa?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Yes. I trimmed the loose threads and counted the pieces twice.",
+          "translation": "Rồi. Em đã cắt chỉ thừa và đếm lại hai lần."
+        },
+        {
+          "speaker": "Next operator",
+          "text": "Please put the bundle ticket on top and place it on my left.",
+          "translation": "Để phiếu bó lên trên và đặt bên trái giúp mình."
+        },
+        {
+          "speaker": "Worker",
+          "text": "Here it is. Two pieces need pressing because the seam is a bit open.",
+          "translation": "Đây ạ. Hai chiếc cần ủi vì đường may hơi hở."
+        },
+        {
+          "speaker": "Next operator",
+          "text": "Thanks. I'll press those two before I attach the labels.",
+          "translation": "Cảm ơn. Mình sẽ ủi hai chiếc đó trước khi gắn nhãn."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "trim",
+          "definition": "cắt chỉ thừa",
+          "example": "Are the threads trimmed?"
+        },
+        {
+          "term": "loose thread",
+          "definition": "chỉ thừa, chỉ sổ",
+          "example": "I trimmed the loose threads."
+        },
+        {
+          "term": "twice",
+          "definition": "hai lần",
+          "example": "I counted the pieces twice."
+        },
+        {
+          "term": "press",
+          "definition": "ủi, là",
+          "example": "Two pieces need pressing."
+        },
+        {
+          "term": "open seam",
+          "definition": "đường may hở",
+          "example": "The seam is a bit open."
+        },
+        {
+          "term": "attach",
+          "definition": "gắn, đính",
+          "example": "I'll attach the labels."
+        }
+      ],
+      "grammar": {
+        "title": "Hiện tại hoàn thành khi giao việc: I've finished",
+        "explanation": "I've finished = đã làm xong tính đến lúc giao hàng.",
+        "examples": [
+          "I've finished this bundle.",
+          "I've trimmed the threads.",
+          "Have you counted the pieces?"
+        ]
+      },
+      "pronunciation": {
+        "focus": "Âm /tʃ/ cuối: attach, stitch",
+        "tip": "attach: đọc rõ 'ch' cuối, không thành 'a-tát'.",
+        "words": [
+          "trim",
+          "twice",
+          "press",
+          "attach"
+        ]
+      },
+      "speakingTasks": [
+        "Báo đồng nghiệp công đoạn sau là bạn đã xong bó.",
+        "Nói hai sản phẩm cần ủi vì đường may hơi hở."
+      ],
+      "questions": [
+        {
+          "prompt": "How many hems are sewn?",
+          "options": [
+            "Ten",
+            "Twenty",
+            "Two"
+          ],
+          "answer": 1,
+          "explanation": "'All twenty hems are sewn.'"
+        },
+        {
+          "prompt": "How many times did the worker count?",
+          "options": [
+            "Once",
+            "Twice",
+            "Three times"
+          ],
+          "answer": 1,
+          "explanation": "'counted the pieces twice'."
+        },
+        {
+          "prompt": "Where should the bundle go?",
+          "options": [
+            "On the right",
+            "In the repair box",
+            "On the left"
+          ],
+          "answer": 2,
+          "explanation": "'place it on my left'."
+        },
+        {
+          "prompt": "Why do two pieces need pressing?",
+          "options": [
+            "The colour is wrong",
+            "The seam is a bit open",
+            "The labels are missing"
+          ],
+          "answer": 1,
+          "explanation": "'the seam is a bit open'."
+        },
+        {
+          "prompt": "Choose the present perfect.",
+          "options": [
+            "I've finished this bundle.",
+            "I finishing this bundle.",
+            "I finished this bundle yesterday now."
+          ],
+          "answer": 0,
+          "explanation": "I've + V3."
+        },
+        {
+          "prompt": "Complete the sentence: Are the threads _____med?",
+          "options": [
+            "trim",
+            "twice",
+            "attach"
+          ],
+          "answer": 0,
+          "explanation": "“trim” nghĩa là “cắt chỉ thừa”. Câu đầy đủ: Are the threads trimmed?"
+        },
+        {
+          "prompt": "What does “loose thread” mean?",
+          "options": [
+            "ủi, là",
+            "gắn, đính",
+            "chỉ thừa, chỉ sổ"
+          ],
+          "answer": 2,
+          "explanation": "“loose thread” = chỉ thừa, chỉ sổ. Ví dụ: I trimmed the loose threads."
+        },
+        {
+          "prompt": "Complete the sentence: I counted the pieces _____.",
+          "options": [
+            "twice",
+            "attach",
+            "loose thread"
+          ],
+          "answer": 0,
+          "explanation": "“twice” nghĩa là “hai lần”. Câu đầy đủ: I counted the pieces twice."
+        },
+        {
+          "prompt": "What does “press” mean?",
+          "options": [
+            "ủi, là",
+            "đường may hở",
+            "gắn, đính"
+          ],
+          "answer": 0,
+          "explanation": "“press” = ủi, là. Ví dụ: Two pieces need pressing."
+        },
+        {
+          "prompt": "What does “open seam” mean?",
+          "options": [
+            "hai lần",
+            "cắt chỉ thừa",
+            "đường may hở"
+          ],
+          "answer": 2,
+          "explanation": "“open seam” = đường may hở. Ví dụ: The seam is a bit open."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-b1-6",
+      "level": "B1",
+      "unit": "B1 · Bài 6",
+      "category": "Từ vựng",
+      "title": "Kim gãy: dừng máy và tìm đủ mảnh",
+      "objective": "Báo kim gãy, tìm đủ mảnh kim và không để mảnh kim lọt vào sản phẩm.",
+      "reading": "Worker: I broke a needle. I stopped the machine at once.\nLine leader: Did you find every piece of the broken needle?\nWorker: I found the tip and the shank. One small piece is still missing.\nLine leader: Don't sew again. Search the fabric, the floor and the machine. We must find all pieces.\nWorker: I found it under the presser foot. Here are all the pieces on the magnet.\nLine leader: Good. Put them in the needle box and write the time. A missing needle piece must never go into a garment.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "I broke a needle. I stopped the machine at once.",
+          "translation": "Em làm gãy kim. Em đã dừng máy ngay."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Did you find every piece of the broken needle?",
+          "translation": "Em đã tìm đủ mọi mảnh kim gãy chưa?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "I found the tip and the shank. One small piece is still missing.",
+          "translation": "Em tìm thấy đầu kim và chuôi kim. Còn thiếu một mảnh nhỏ."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Don't sew again. Search the fabric, the floor and the machine. We must find all pieces.",
+          "translation": "Đừng may tiếp. Tìm trên vải, dưới sàn và trên máy. Phải tìm đủ hết các mảnh."
+        },
+        {
+          "speaker": "Worker",
+          "text": "I found it under the presser foot. Here are all the pieces on the magnet.",
+          "translation": "Em tìm thấy dưới chân vịt. Đây là đủ các mảnh trên nam châm."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Good. Put them in the needle box and write the time. A missing needle piece must never go into a garment.",
+          "translation": "Tốt. Bỏ vào hộp kim và ghi giờ. Không được để mảnh kim sót lọt vào sản phẩm."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "broken needle",
+          "definition": "kim gãy",
+          "example": "I broke a needle."
+        },
+        {
+          "term": "tip",
+          "definition": "đầu kim",
+          "example": "I found the tip."
+        },
+        {
+          "term": "shank",
+          "definition": "chuôi kim",
+          "example": "I found the shank."
+        },
+        {
+          "term": "presser foot",
+          "definition": "chân vịt",
+          "example": "It was under the presser foot."
+        },
+        {
+          "term": "magnet",
+          "definition": "nam châm",
+          "example": "The pieces are on the magnet."
+        },
+        {
+          "term": "needle box",
+          "definition": "hộp kim gãy",
+          "example": "Put them in the needle box."
+        }
+      ],
+      "grammar": {
+        "title": "must never / at once",
+        "explanation": "must never = tuyệt đối không; at once = ngay lập tức.",
+        "examples": [
+          "I stopped the machine at once.",
+          "A needle piece must never go into a garment.",
+          "Don't sew again."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Trọng âm: PRESser foot, MAG-net, NEEDLE box",
+        "tip": "Nhấn âm đầu các cụm dụng cụ.",
+        "words": [
+          "needle",
+          "presser",
+          "magnet",
+          "shank"
+        ]
+      },
+      "speakingTasks": [
+        "Báo kim gãy và nói bạn đã dừng máy ngay.",
+        "Nói còn thiếu một mảnh kim và bạn sẽ tìm tiếp."
+      ],
+      "questions": [
+        {
+          "prompt": "What did the worker do at once?",
+          "options": [
+            "Sewed faster",
+            "Changed the bundle",
+            "Stopped the machine"
+          ],
+          "answer": 2,
+          "explanation": "'I stopped the machine at once.'"
+        },
+        {
+          "prompt": "What is still missing at first?",
+          "options": [
+            "One small piece",
+            "The tip",
+            "The shank"
+          ],
+          "answer": 0,
+          "explanation": "'One small piece is still missing.'"
+        },
+        {
+          "prompt": "Where was the last piece found?",
+          "options": [
+            "Under the presser foot",
+            "On the floor",
+            "In the repair box"
+          ],
+          "answer": 0,
+          "explanation": "'under the presser foot'."
+        },
+        {
+          "prompt": "Where should the broken pieces go?",
+          "options": [
+            "Back on the machine",
+            "In the trash on the floor",
+            "In the needle box"
+          ],
+          "answer": 2,
+          "explanation": "'Put them in the needle box'."
+        },
+        {
+          "prompt": "Choose the rule.",
+          "options": [
+            "A needle piece must never going into a garment.",
+            "A needle piece must never go into a garment.",
+            "Never a needle piece go."
+          ],
+          "answer": 1,
+          "explanation": "must never + động từ nguyên mẫu."
+        },
+        {
+          "prompt": "What does “broken needle” mean?",
+          "options": [
+            "chuôi kim",
+            "kim gãy",
+            "nam châm"
+          ],
+          "answer": 1,
+          "explanation": "“broken needle” = kim gãy. Ví dụ: I broke a needle."
+        },
+        {
+          "prompt": "What does “tip” mean?",
+          "options": [
+            "đầu kim",
+            "chân vịt",
+            "kim gãy"
+          ],
+          "answer": 0,
+          "explanation": "“tip” = đầu kim. Ví dụ: I found the tip."
+        },
+        {
+          "prompt": "Complete the sentence: I found the _____.",
+          "options": [
+            "shank",
+            "presser foot",
+            "needle box"
+          ],
+          "answer": 0,
+          "explanation": "“shank” nghĩa là “chuôi kim”. Câu đầy đủ: I found the shank."
+        },
+        {
+          "prompt": "What does “presser foot” mean?",
+          "options": [
+            "hộp kim gãy",
+            "chân vịt",
+            "kim gãy"
+          ],
+          "answer": 1,
+          "explanation": "“presser foot” = chân vịt. Ví dụ: It was under the presser foot."
+        },
+        {
+          "prompt": "Complete the sentence: The pieces are on the _____.",
+          "options": [
+            "broken needle",
+            "magnet",
+            "shank"
+          ],
+          "answer": 1,
+          "explanation": "“magnet” nghĩa là “nam châm”. Câu đầy đủ: The pieces are on the magnet."
         }
       ],
       "audioIds": []
@@ -2331,6 +3928,414 @@
           ],
           "answer": 1,
           "explanation": "“recycled” nghĩa là “tái chế”. Câu đầy đủ: We use recycled polyester."
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-b2-4",
+      "level": "B2",
+      "unit": "B2 · Bài 4",
+      "category": "Giao tiếp",
+      "title": "Đề nghị tháo may và làm lại trên chuyền",
+      "objective": "So với mẫu đã duyệt, nêu số lượng ảnh hưởng và đề xuất sửa trong ca.",
+      "reading": "Worker: I think we should unpick these collars. The points don't match the sample, even though the stitch looks straight.\nLine leader: How many pieces are affected?\nWorker: About thirty. I noticed it when I compared the third bundle with the approved sample.\nLine leader: If we ship them like this, the line will have to stop later.\nWorker: If we unpick now, we lose about an hour, but we can resew them before the end of the shift.\nLine leader: Do that. Keep the repaired pieces separate and ask QC to check the first five.\nWorker: I'll start with the worst collars and report when the first five are ready.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "I think we should unpick these collars. The points don't match the sample, even though the stitch looks straight.",
+          "translation": "Em nghĩ mình nên tháo các cổ áo này. Đỉnh cổ không khớp mẫu, dù đường may trông thẳng."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "How many pieces are affected?",
+          "translation": "Bao nhiêu chiếc bị ảnh hưởng?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "About thirty. I noticed it when I compared the third bundle with the approved sample.",
+          "translation": "Khoảng ba mươi. Em nhận ra khi so bó thứ ba với mẫu đã duyệt."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "If we ship them like this, the line will have to stop later.",
+          "translation": "Nếu cứ để như vậy thì chuyền sẽ phải dừng sau này."
+        },
+        {
+          "speaker": "Worker",
+          "text": "If we unpick now, we lose about an hour, but we can resew them before the end of the shift.",
+          "translation": "Nếu tháo ngay, mình mất khoảng một tiếng, nhưng có thể may lại trước hết ca."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Do that. Keep the repaired pieces separate and ask QC to check the first five.",
+          "translation": "Làm vậy đi. Để riêng hàng đã sửa và nhờ QC kiểm năm chiếc đầu."
+        },
+        {
+          "speaker": "Worker",
+          "text": "I'll start with the worst collars and report when the first five are ready.",
+          "translation": "Em sẽ bắt đầu từ những cổ xấu nhất và báo khi năm chiếc đầu sẵn sàng."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "collar point",
+          "definition": "đỉnh cổ áo",
+          "example": "The points don't match the sample."
+        },
+        {
+          "term": "affected",
+          "definition": "bị ảnh hưởng",
+          "example": "How many pieces are affected?"
+        },
+        {
+          "term": "approved sample",
+          "definition": "mẫu đã duyệt",
+          "example": "I compared it with the approved sample."
+        },
+        {
+          "term": "resew",
+          "definition": "may lại",
+          "example": "We can resew them before the end of the shift."
+        },
+        {
+          "term": "shift",
+          "definition": "ca làm",
+          "example": "before the end of the shift"
+        },
+        {
+          "term": "repaired",
+          "definition": "đã sửa",
+          "example": "Keep the repaired pieces separate."
+        }
+      ],
+      "grammar": {
+        "title": "If + hiện tại, will / can: nêu hệ quả trên chuyền",
+        "explanation": "If we unpick now, we can resew... — điều kiện có thật, dùng để đề xuất.",
+        "examples": [
+          "If we unpick now, we can resew them today.",
+          "If we ship them like this, the line will stop later.",
+          "I'll report when the first five are ready."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Ngữ điệu đề xuất: I THINK we should unPICK",
+        "tip": "Nói chậm, nhấn đề xuất, không đổ lỗi cho người khác.",
+        "words": [
+          "unpick",
+          "affected",
+          "approved",
+          "resew"
+        ]
+      },
+      "speakingTasks": [
+        "Đề nghị tháo may vì cổ áo không khớp mẫu.",
+        "Nói bạn sẽ báo khi năm sản phẩm sửa đầu tiên sẵn sàng."
+      ],
+      "questions": [
+        {
+          "prompt": "What does not match the sample?",
+          "options": [
+            "The collar points",
+            "The thread colour only",
+            "The size labels"
+          ],
+          "answer": 0,
+          "explanation": "'The points don't match the sample'."
+        },
+        {
+          "prompt": "How many pieces are affected?",
+          "options": [
+            "Three",
+            "About thirty",
+            "Five"
+          ],
+          "answer": 1,
+          "explanation": "'About thirty'."
+        },
+        {
+          "prompt": "When did the worker notice the problem?",
+          "options": [
+            "After shipping",
+            "At clock-in",
+            "When comparing the third bundle with the sample"
+          ],
+          "answer": 2,
+          "explanation": "'when I compared the third bundle'."
+        },
+        {
+          "prompt": "What should happen to the first five repaired pieces?",
+          "options": [
+            "They go straight to packing",
+            "QC should check them",
+            "They go in the trash"
+          ],
+          "answer": 1,
+          "explanation": "'ask QC to check the first five'."
+        },
+        {
+          "prompt": "Choose the first conditional.",
+          "options": [
+            "If we unpicked now, we can resew.",
+            "If we unpick now, we can resew them.",
+            "If we unpick now, we could resewed."
+          ],
+          "answer": 1,
+          "explanation": "If + hiện tại, can/will + V."
+        },
+        {
+          "prompt": "What does “collar point” mean?",
+          "options": [
+            "ca làm",
+            "mẫu đã duyệt",
+            "đỉnh cổ áo"
+          ],
+          "answer": 2,
+          "explanation": "“collar point” = đỉnh cổ áo. Ví dụ: The points don't match the sample."
+        },
+        {
+          "prompt": "What does “affected” mean?",
+          "options": [
+            "ca làm",
+            "bị ảnh hưởng",
+            "đã sửa"
+          ],
+          "answer": 1,
+          "explanation": "“affected” = bị ảnh hưởng. Ví dụ: How many pieces are affected?"
+        },
+        {
+          "prompt": "Complete the sentence: I compared it with the _____.",
+          "options": [
+            "approved sample",
+            "collar point",
+            "shift"
+          ],
+          "answer": 0,
+          "explanation": "“approved sample” nghĩa là “mẫu đã duyệt”. Câu đầy đủ: I compared it with the approved sample."
+        },
+        {
+          "prompt": "What does “resew” mean?",
+          "options": [
+            "may lại",
+            "bị ảnh hưởng",
+            "ca làm"
+          ],
+          "answer": 0,
+          "explanation": "“resew” = may lại. Ví dụ: We can resew them before the end of the shift."
+        },
+        {
+          "prompt": "Complete the sentence: before the end of the _____",
+          "options": [
+            "approved sample",
+            "affected",
+            "shift"
+          ],
+          "answer": 2,
+          "explanation": "“shift” nghĩa là “ca làm”. Câu đầy đủ: before the end of the shift"
+        }
+      ],
+      "audioIds": []
+    },
+    {
+      "id": "garment-b2-5",
+      "level": "B2",
+      "unit": "B2 · Bài 5",
+      "category": "Kỹ năng",
+      "title": "Bàn giao cuối ca",
+      "objective": "Báo sản lượng, hàng còn lại, sự cố máy và ghi chú cho ca sau.",
+      "reading": "Worker: Before I leave, here's my end-of-shift report.\nLine leader: Go ahead.\nWorker: I finished one hundred and eighty pieces. Twenty pieces are still in the bundle, waiting for thread.\nLine leader: Any machine problems or quality issues?\nWorker: Machine eight skipped stitches after three o'clock. The mechanic adjusted the tension, and the last forty pieces are fine. I left two stained pieces in the repair box.\nLine leader: Thanks. Please tell the next shift that the navy thread is low, and don't start a new bundle if the bobbin is almost empty.\nWorker: I'll write that on the handover sheet and clean my table before I clock out.",
+      "dialogue": [
+        {
+          "speaker": "Worker",
+          "text": "Before I leave, here's my end-of-shift report.",
+          "translation": "Trước khi về, đây là báo cáo cuối ca của em."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Go ahead.",
+          "translation": "Em nói đi."
+        },
+        {
+          "speaker": "Worker",
+          "text": "I finished one hundred and eighty pieces. Twenty pieces are still in the bundle, waiting for thread.",
+          "translation": "Em đã làm xong một trăm tám mươi chiếc. Còn hai mươi chiếc trong bó, đang chờ chỉ."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Any machine problems or quality issues?",
+          "translation": "Máy có sự cố hay hàng có lỗi gì không?"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Machine eight skipped stitches after three o'clock. The mechanic adjusted the tension, and the last forty pieces are fine. I left two stained pieces in the repair box.",
+          "translation": "Máy số tám bỏ mũi sau ba giờ. Thợ máy đã chỉnh sức căng chỉ, và bốn mươi chiếc cuối ổn. Em để hai chiếc bị bẩn trong thùng hàng sửa."
+        },
+        {
+          "speaker": "Line leader",
+          "text": "Thanks. Please tell the next shift that the navy thread is low, and don't start a new bundle if the bobbin is almost empty.",
+          "translation": "Cảm ơn. Nhắn ca sau là chỉ navy sắp hết, và đừng mở bó mới nếu suốt gần hết."
+        },
+        {
+          "speaker": "Worker",
+          "text": "I'll write that on the handover sheet and clean my table before I clock out.",
+          "translation": "Em sẽ ghi vào phiếu bàn giao và dọn bàn trước khi chấm công ra ca."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "end of shift",
+          "definition": "cuối ca",
+          "example": "Here's my end-of-shift report."
+        },
+        {
+          "term": "tension",
+          "definition": "sức căng chỉ",
+          "example": "The mechanic adjusted the tension."
+        },
+        {
+          "term": "stained",
+          "definition": "bị bẩn",
+          "example": "I left two stained pieces in the repair box."
+        },
+        {
+          "term": "handover sheet",
+          "definition": "phiếu bàn giao",
+          "example": "I'll write that on the handover sheet."
+        },
+        {
+          "term": "clock out",
+          "definition": "chấm công ra ca",
+          "example": "Clean my table before I clock out."
+        },
+        {
+          "term": "low",
+          "definition": "sắp hết",
+          "example": "The navy thread is low."
+        }
+      ],
+      "grammar": {
+        "title": "Quá khứ đơn để bàn giao việc đã xảy ra trong ca",
+        "explanation": "I finished / The mechanic adjusted: việc đã xong trong ca vừa rồi.",
+        "examples": [
+          "I finished one hundred and eighty pieces.",
+          "The mechanic adjusted the tension.",
+          "I left two stained pieces in the repair box."
+        ]
+      },
+      "pronunciation": {
+        "focus": "Báo cáo: nói số trước, sự cố sau",
+        "tip": "ONE hundred and EIGHty pieces. Sau đó mới nói máy và hàng sửa.",
+        "words": [
+          "tension",
+          "handover",
+          "stained",
+          "shift"
+        ]
+      },
+      "speakingTasks": [
+        "Báo cáo cuối ca: số đã làm và số còn lại.",
+        "Ghi một lưu ý cho ca sau về chỉ hoặc suốt."
+      ],
+      "questions": [
+        {
+          "prompt": "How many pieces did the worker finish?",
+          "options": [
+            "40",
+            "80",
+            "180"
+          ],
+          "answer": 2,
+          "explanation": "'one hundred and eighty pieces'."
+        },
+        {
+          "prompt": "Why are twenty pieces still in the bundle?",
+          "options": [
+            "They are waiting for thread",
+            "QC rejected them",
+            "The power is off"
+          ],
+          "answer": 0,
+          "explanation": "'waiting for thread'."
+        },
+        {
+          "prompt": "What did the mechanic adjust?",
+          "options": [
+            "The needle box",
+            "The tension",
+            "The bundle ticket"
+          ],
+          "answer": 1,
+          "explanation": "'adjusted the tension'."
+        },
+        {
+          "prompt": "What should the next shift know?",
+          "options": [
+            "The navy thread is low",
+            "The factory is closed",
+            "All bobbins are full"
+          ],
+          "answer": 0,
+          "explanation": "'the navy thread is low'."
+        },
+        {
+          "prompt": "Choose the past-tense report.",
+          "options": [
+            "I finished 180 pieces.",
+            "I finishing 180 pieces.",
+            "I finish 180 pieces."
+          ],
+          "answer": 0,
+          "explanation": "Báo việc đã xong trong ca: V2."
+        },
+        {
+          "prompt": "What does “end of shift” mean?",
+          "options": [
+            "phiếu bàn giao",
+            "cuối ca",
+            "bị bẩn"
+          ],
+          "answer": 1,
+          "explanation": "“end of shift” = cuối ca. Ví dụ: Here's my end-of-shift report."
+        },
+        {
+          "prompt": "What does “tension” mean?",
+          "options": [
+            "cuối ca",
+            "sức căng chỉ",
+            "bị bẩn"
+          ],
+          "answer": 1,
+          "explanation": "“tension” = sức căng chỉ. Ví dụ: The mechanic adjusted the tension."
+        },
+        {
+          "prompt": "Complete the sentence: I left two _____ pieces in the repair box.",
+          "options": [
+            "handover sheet",
+            "stained",
+            "clock out"
+          ],
+          "answer": 1,
+          "explanation": "“stained” nghĩa là “bị bẩn”. Câu đầy đủ: I left two stained pieces in the repair box."
+        },
+        {
+          "prompt": "What does “handover sheet” mean?",
+          "options": [
+            "bị bẩn",
+            "phiếu bàn giao",
+            "cuối ca"
+          ],
+          "answer": 1,
+          "explanation": "“handover sheet” = phiếu bàn giao. Ví dụ: I'll write that on the handover sheet."
+        },
+        {
+          "prompt": "Complete the sentence: Clean my table before I _____.",
+          "options": [
+            "handover sheet",
+            "clock out",
+            "stained"
+          ],
+          "answer": 1,
+          "explanation": "“clock out” nghĩa là “chấm công ra ca”. Câu đầy đủ: Clean my table before I clock out."
         }
       ],
       "audioIds": []
